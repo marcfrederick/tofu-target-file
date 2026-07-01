@@ -15,7 +15,7 @@ jobs:
       id-token: write # Required for attest build provenance
       attestations: write # Required for attest build provenance
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - uses: actions/setup-go@v6
